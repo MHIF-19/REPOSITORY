@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#32111e"/>
+      <stop offset="1" stop-color="#17080f"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f2d19a"/>
+      <stop offset="1" stop-color="#c77a55"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" rx="36" fill="url(#bg)"/>
+  <rect x="74" y="62" width="1052" height="636" rx="28" stroke="#f2d19a" stroke-opacity=".16"/>
+  <text x="112" y="116" fill="#d0b998" font-family="Arial,sans-serif" font-size="17" letter-spacing="5">DATA INSIGHTS / OVERVIEW</text>
+  <text x="112" y="178" fill="#f5e8d2" font-family="Arial,sans-serif" font-size="39" font-weight="700">A clearer view of the data.</text>
+  <g>
+    <rect x="112" y="218" width="294" height="112" rx="18" fill="#3a1723" stroke="#f2d19a" stroke-opacity=".15"/>
+    <rect x="428" y="218" width="294" height="112" rx="18" fill="#3a1723" stroke="#f2d19a" stroke-opacity=".15"/>
+    <rect x="744" y="218" width="294" height="112" rx="18" fill="#3a1723" stroke="#f2d19a" stroke-opacity=".15"/>
+    <text x="140" y="260" fill="#d0b998" font-family="Arial,sans-serif" font-size="15" letter-spacing="2">RECORDS REVIEWED</text>
+    <text x="140" y="306" fill="#f2d19a" font-family="Arial,sans-serif" font-size="34" font-weight="700">24,806</text>
+    <text x="456" y="260" fill="#d0b998" font-family="Arial,sans-serif" font-size="15" letter-spacing="2">FEATURES TRACKED</text>
+    <text x="456" y="306" fill="#e0a36b" font-family="Arial,sans-serif" font-size="34" font-weight="700">128</text>
+    <text x="772" y="260" fill="#d0b998" font-family="Arial,sans-serif" font-size="15" letter-spacing="2">DATA QUALITY</text>
+    <text x="772" y="306" fill="#f2d19a" font-family="Arial,sans-serif" font-size="34" font-weight="700">98.4%</text>
+  </g>
+  <rect x="112" y="356" width="926" height="284" rx="20" fill="#260e19" stroke="#f2d19a" stroke-opacity=".13"/>
+  <text x="144" y="400" fill="#f5e8d2" font-family="Arial,sans-serif" font-size="19" font-weight="700">Distribution by category</text>
+  <g stroke="#f2d19a" stroke-opacity=".1">
+    <path d="M152 450H998M152 500H998M152 550H998M152 600H998"/>
+  </g>
+  <g fill="url(#bar)">
+    <rect x="190" y="514" width="54" height="86" rx="8"/>
+    <rect x="276" y="474" width="54" height="126" rx="8"/>
+    <rect x="362" y="492" width="54" height="108" rx="8"/>
+    <rect x="448" y="438" width="54" height="162" rx="8"/>
+    <rect x="534" y="466" width="54" height="134" rx="8"/>
+    <rect x="620" y="421" width="54" height="179" rx="8"/>
+    <rect x="706" y="450" width="54" height="150" rx="8"/>
+    <rect x="792" y="402" width="54" height="198" rx="8"/>
+    <rect x="878" y="430" width="54" height="170" rx="8"/>
+  </g>
+  <g fill="#cdb797" font-family="Arial,sans-serif" font-size="13">
+    <text x="185" y="624">01</text><text x="271" y="624">02</text><text x="357" y="624">03</text>
+    <text x="443" y="624">04</text><text x="529" y="624">05</text><text x="615" y="624">06</text>
+    <text x="701" y="624">07</text><text x="787" y="624">08</text><text x="873" y="624">09</text>
+  </g>
+</svg>

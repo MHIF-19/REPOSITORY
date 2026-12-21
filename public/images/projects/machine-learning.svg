@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="30" x2="1090" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#30101c"/>
+      <stop offset="1" stop-color="#16070d"/>
+    </linearGradient>
+    <linearGradient id="line" x1="260" y1="470" x2="1000" y2="206" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2D19A"/>
+      <stop offset="1" stop-color="#C77A55"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(460 300 -280 430 850 165)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E0A36B" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#E0A36B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="760" rx="36" fill="url(#bg)"/>
+  <rect width="1200" height="760" rx="36" fill="url(#glow)"/>
+  <g stroke="#F2D19A" stroke-opacity=".09">
+    <path d="M120 170H1080M120 270H1080M120 370H1080M120 470H1080M120 570H1080"/>
+    <path d="M220 130V630M380 130V630M540 130V630M700 130V630M860 130V630M1020 130V630"/>
+  </g>
+  <path d="m165 520 156-75 145 38 160-144 143 26 180-173 86 21" stroke="url(#line)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#1B080F" stroke="#E0A36B" stroke-width="5">
+    <circle cx="165" cy="520" r="11"/><circle cx="321" cy="445" r="11"/>
+    <circle cx="466" cy="483" r="11"/><circle cx="626" cy="339" r="11"/>
+    <circle cx="769" cy="365" r="11"/><circle cx="949" cy="192" r="11"/>
+    <circle cx="1035" cy="213" r="11"/>
+  </g>
+  <rect x="88" y="78" width="1024" height="604" rx="28" stroke="#FFFFFF" stroke-opacity=".12" stroke-width="2"/>
+  <text x="128" y="128" fill="#CDB797" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">DATA SCIENCE / 01</text>
+  <text x="128" y="206" fill="#F2F2EE" font-family="Arial,sans-serif" font-size="44" font-weight="700">Find the signal.</text>
+  <text x="128" y="246" fill="#CDB797" font-family="Arial,sans-serif" font-size="20">Explore · model · validate</text>
+  <rect x="808" y="84" width="250" height="46" rx="23" fill="#E0A36B" fill-opacity=".09" stroke="#E0A36B" stroke-opacity=".4"/>
+  <text x="836" y="114" fill="#F2D19A" font-family="Arial,sans-serif" font-size="15" letter-spacing="2">MACHINE LEARNING</text>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="0" x2="1120" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#30101c"/>
+      <stop offset="1" stop-color="#17080f"/>
+    </linearGradient>
+    <linearGradient id="heat" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f2d19a"/>
+      <stop offset="1" stop-color="#9f5143"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" rx="36" fill="url(#bg)"/>
+  <rect x="78" y="64" width="1044" height="632" rx="28" stroke="#f2d19a" stroke-opacity=".16"/>
+  <text x="116" y="118" fill="#d0b998" font-family="Arial,sans-serif" font-size="17" letter-spacing="5">FEATURE ENGINEERING / 02</text>
+  <text x="116" y="180" fill="#f5e8d2" font-family="Arial,sans-serif" font-size="38" font-weight="700">Find the useful signals.</text>
+  <text x="116" y="218" fill="#cdb797" font-family="Arial,sans-serif" font-size="19">Relationships across a compact feature set</text>
+  <rect x="116" y="258" width="604" height="352" rx="18" fill="#240d17" stroke="#f2d19a" stroke-opacity=".14"/>
+  <text x="148" y="300" fill="#f5e8d2" font-family="Arial,sans-serif" font-size="17" font-weight="700">Feature correlation</text>
+  <g fill="#b9664f" fill-opacity=".72">
+    <rect x="190" y="334" width="46" height="38" rx="6" fill="#f2d19a"/>
+    <rect x="244" y="334" width="46" height="38" rx="6" fill="#c77a55"/>
+    <rect x="298" y="334" width="46" height="38" rx="6" fill="#733d3b"/>
+    <rect x="352" y="334" width="46" height="38" rx="6" fill="#d38c60"/>
+    <rect x="406" y="334" width="46" height="38" rx="6" fill="#9f5143"/>
+    <rect x="460" y="334" width="46" height="38" rx="6" fill="#e0a36b"/>
+    <rect x="514" y="334" width="46" height="38" rx="6" fill="#6a3535"/>
+    <rect x="568" y="334" width="46" height="38" rx="6" fill="#c77a55"/>
+    <rect x="190" y="380" width="46" height="38" rx="6" fill="#c77a55"/>
+    <rect x="244" y="380" width="46" height="38" rx="6" fill="#f2d19a"/>
+    <rect x="298" y="380" width="46" height="38" rx="6" fill="#e0a36b"/>
+    <rect x="352" y="380" width="46" height="38" rx="6" fill="#713b3a"/>
+    <rect x="406" y="380" width="46" height="38" rx="6" fill="#c77a55"/>
+    <rect x="460" y="380" width="46" height="38" rx="6" fill="#75403a"/>
+    <rect x="514" y="380" width="46" height="38" rx="6" fill="#dda06a"/>
+    <rect x="568" y="380" width="46" height="38" rx="6" fill="#8d4a3f"/>
+    <rect x="190" y="426" width="46" height="38" rx="6" fill="#733d3b"/>
+    <rect x="244" y="426" width="46" height="38" rx="6" fill="#e0a36b"/>
+    <rect x="298" y="426" width="46" height="38" rx="6" fill="#f2d19a"/>
+    <rect x="352" y="426" width="46" height="38" rx="6" fill="#c77a55"/>
+    <rect x="406" y="426" width="46" height="38" rx="6" fill="#e0a36b"/>
+    <rect x="460" y="426" width="46" height="38" rx="6" fill="#8d4a3f"/>
+    <rect x="514" y="426" width="46" height="38" rx="6" fill="#c77a55"/>
+    <rect x="568" y="426" width="46" height="38" rx="6" fill="#6a3535"/>
+    <rect x="190" y="472" width="46" height="38" rx="6" fill="#d38c60"/>
+    <rect x="244" y="472" width="46" height="38" rx="6" fill="#713b3a"/>
+    <rect x="298" y="472" width="46" height="38" rx="6" fill="#c77a55"/>
+    <rect x="352" y="472" width="46" height="38" rx="6" fill="#f2d19a"/>
+    <rect x="406" y="472" width="46" height="38" rx="6" fill="#8d4a3f"/>
+    <rect x="460" y="472" width="46" height="38" rx="6" fill="#e0a36b"/>
+    <rect x="514" y="472" width="46" height="38" rx="6" fill="#f2d19a"/>
+    <rect x="568" y="472" width="46" height="38" rx="6" fill="#c77a55"/>
+    <rect x="190" y="518" width="46" height="38" rx="6" fill="#9f5143"/>
+    <rect x="244" y="518" width="46" height="38" rx="6" fill="#c77a55"/>
+    <rect x="298" y="518" width="46" height="38" rx="6" fill="#e0a36b"/>
+    <rect x="352" y="518" width="46" height="38" rx="6" fill="#8d4a3f"/>
+    <rect x="406" y="518" width="46" height="38" rx="6" fill="#f2d19a"/>
+    <rect x="460" y="518" width="46" height="38" rx="6" fill="#c77a55"/>
+    <rect x="514" y="518" width="46" height="38" rx="6" fill="#733d3b"/>
+    <rect x="568" y="518" width="46" height="38" rx="6" fill="#e0a36b"/>
+  </g>
+  <g fill="#d0b998" font-family="Arial,sans-serif" font-size="12">
+    <text x="190" y="582">AGE</text><text x="258" y="582">TENURE</text><text x="338" y="582">SCORE</text><text x="406" y="582">VALUE</text>
+    <text x="475" y="582">RATE</text><text x="535" y="582">SEGMENT</text>
+  </g>
+  <rect x="756" y="258" width="326" height="352" rx="18" fill="#240d17" stroke="#f2d19a" stroke-opacity=".14"/>
+  <text x="790" y="300" fill="#f5e8d2" font-family="Arial,sans-serif" font-size="17" font-weight="700">Top contributors</text>
+  <g fill="#d0b998" font-family="Arial,sans-serif" font-size="14">
+    <text x="790" y="356">TENURE</text><text x="790" y="420">PURCHASE RATE</text><text x="790" y="484">ACCOUNT AGE</text><text x="790" y="548">ACTIVITY</text>
+  </g>
+  <g fill="#3b1a23">
+    <rect x="790" y="368" width="250" height="10" rx="5"/><rect x="790" y="432" width="250" height="10" rx="5"/>
+    <rect x="790" y="496" width="250" height="10" rx="5"/><rect x="790" y="560" width="250" height="10" rx="5"/>
+  </g>
+  <g fill="url(#heat)">
+    <rect x="790" y="368" width="202" height="10" rx="5"/><rect x="790" y="432" width="164" height="10" rx="5"/>
+    <rect x="790" y="496" width="132" height="10" rx="5"/><rect x="790" y="560" width="96" height="10" rx="5"/>
+  </g>
+</svg>

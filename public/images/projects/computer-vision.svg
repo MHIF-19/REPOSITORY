@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="10" x2="1090" y2="730" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#30101c"/>
+      <stop offset="1" stop-color="#16070d"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="250" y1="150" x2="920" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2D19A"/>
+      <stop offset="1" stop-color="#C77A55"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(440 270 -265 432 866 235)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C77A55" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#C77A55" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="760" rx="36" fill="url(#bg)"/>
+  <rect width="1200" height="760" rx="36" fill="url(#glow)"/>
+  <rect x="88" y="78" width="1024" height="604" rx="28" stroke="#FFFFFF" stroke-opacity=".12" stroke-width="2"/>
+  <text x="128" y="128" fill="#CDB797" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">DEEP LEARNING / 02</text>
+  <text x="128" y="206" fill="#F2F2EE" font-family="Arial,sans-serif" font-size="44" font-weight="700">Teach machines to see.</text>
+  <text x="128" y="246" fill="#CDB797" font-family="Arial,sans-serif" font-size="20">Observe · learn · recognize</text>
+  <g stroke="url(#frame)" stroke-width="5">
+    <path d="M230 330v-30a18 18 0 0 1 18-18h48M970 330v-30a18 18 0 0 0-18-18h-48M230 490v30a18 18 0 0 0 18 18h48M970 490v30a18 18 0 0 1-18 18h-48"/>
+    <rect x="360" y="294" width="480" height="242" rx="24" stroke-opacity=".5"/>
+  </g>
+  <g fill="#E0A36B">
+    <circle cx="430" cy="362" r="9"/><circle cx="475" cy="362" r="9"/><circle cx="520" cy="362" r="9"/>
+    <circle cx="565" cy="362" r="9"/><circle cx="610" cy="362" r="9"/><circle cx="655" cy="362" r="9"/>
+    <circle cx="700" cy="362" r="9"/><circle cx="745" cy="362" r="9"/>
+  </g>
+  <g stroke="#F2D19A" stroke-opacity=".5" stroke-width="2">
+    <path d="m430 371 60 53m-15-53 40 53m5-53 20 53m25-53v53m25-53-20 53m65-53-40 53m85-53-60 53"/>
+  </g>
+  <rect x="490" y="422" width="220" height="70" rx="14" fill="#C77A55" fill-opacity=".12" stroke="#C77A55" stroke-opacity=".55" stroke-width="2"/>
+  <text x="523" y="466" fill="#F2D19A" font-family="Arial,sans-serif" font-size="18" letter-spacing="2">VISION MODEL</text>
+  <rect x="808" y="84" width="250" height="46" rx="23" fill="#C77A55" fill-opacity=".1" stroke="#C77A55" stroke-opacity=".45"/>
+  <text x="838" y="114" fill="#F2D19A" font-family="Arial,sans-serif" font-size="15" letter-spacing="2">COMPUTER VISION</text>
+</svg>

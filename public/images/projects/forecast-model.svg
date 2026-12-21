@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="90" y1="0" x2="1100" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#32111e"/>
+      <stop offset="1" stop-color="#17080f"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="300" x2="0" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e0a36b" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#e0a36b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" rx="36" fill="url(#bg)"/>
+  <rect x="78" y="64" width="1044" height="632" rx="28" stroke="#f2d19a" stroke-opacity=".16"/>
+  <text x="116" y="118" fill="#d0b998" font-family="Arial,sans-serif" font-size="17" letter-spacing="5">FORECASTING / EXPERIMENT 04</text>
+  <text x="116" y="180" fill="#f5e8d2" font-family="Arial,sans-serif" font-size="39" font-weight="700">From history to a forecast.</text>
+  <rect x="116" y="222" width="968" height="406" rx="22" fill="#250d17" stroke="#f2d19a" stroke-opacity=".14"/>
+  <g fill="#d0b998" font-family="Arial,sans-serif" font-size="14">
+    <text x="152" y="268">OBSERVED VALUES</text>
+    <text x="832" y="268" fill="#e0a36b">PROJECTED RANGE</text>
+  </g>
+  <rect x="798" y="244" width="18" height="18" rx="5" fill="#c77a55" fill-opacity=".65"/>
+  <g stroke="#f2d19a" stroke-opacity=".1">
+    <path d="M160 320H1040M160 382H1040M160 444H1040M160 506H1040M160 568H1040"/>
+    <path d="M240 300V588M400 300V588M560 300V588M720 300V588M880 300V588M1040 300V588"/>
+  </g>
+  <path d="M160 534C222 516 252 462 310 477S395 518 452 450 540 421 590 435 675 383 728 403 808 352 855 365 934 322 1040 338L1040 472C951 464 908 496 855 477S775 525 728 506 650 551 590 533 508 571 452 564 364 584 310 572 220 602 160 604Z" fill="url(#area)"/>
+  <path d="M160 564C222 544 252 495 310 512S395 550 452 485 540 455 590 468 675 418 728 438 808 388 855 404" stroke="#f2d19a" stroke-width="6" stroke-linecap="round"/>
+  <path d="M855 404C912 386 940 349 988 366S1020 340 1040 338" stroke="#c77a55" stroke-width="6" stroke-linecap="round" stroke-dasharray="12 12"/>
+  <g fill="#f2d19a">
+    <circle cx="160" cy="564" r="7"/><circle cx="310" cy="512" r="7"/><circle cx="452" cy="485" r="7"/>
+    <circle cx="590" cy="468" r="7"/><circle cx="728" cy="438" r="7"/><circle cx="855" cy="404" r="7"/>
+  </g>
+  <path d="M855 320V588" stroke="#e0a36b" stroke-opacity=".6" stroke-dasharray="7 9"/>
+  <rect x="814" y="536" width="192" height="46" rx="23" fill="#3b1a23" stroke="#e0a36b" stroke-opacity=".45"/>
+  <text x="846" y="565" fill="#f2d19a" font-family="Arial,sans-serif" font-size="15" letter-spacing="2">FORECAST START</text>
+</svg>

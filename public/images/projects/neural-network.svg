@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="100" y1="0" x2="1100" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#32111e"/>
+      <stop offset="1" stop-color="#17080f"/>
+    </linearGradient>
+    <linearGradient id="wire" x1="260" y1="250" x2="940" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e0a36b" stop-opacity=".35"/>
+      <stop offset=".5" stop-color="#f2d19a" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#c77a55" stop-opacity=".35"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" rx="36" fill="url(#bg)"/>
+  <rect x="78" y="64" width="1044" height="632" rx="28" stroke="#f2d19a" stroke-opacity=".16"/>
+  <text x="116" y="118" fill="#d0b998" font-family="Arial,sans-serif" font-size="17" letter-spacing="5">DEEP LEARNING / 07</text>
+  <text x="116" y="180" fill="#f5e8d2" font-family="Arial,sans-serif" font-size="39" font-weight="700">Layers learn together.</text>
+  <text x="116" y="220" fill="#cdb797" font-family="Arial,sans-serif" font-size="19">A simple view of a connected model</text>
+  <g stroke="url(#wire)" stroke-width="3">
+    <path d="M286 340 466 292M286 340 466 386M286 340 466 480M286 436 466 292M286 436 466 386M286 436 466 480M286 532 466 292M286 532 466 386M286 532 466 480"/>
+    <path d="M494 292 674 340M494 292 674 436M494 292 674 532M494 386 674 340M494 386 674 436M494 386 674 532M494 480 674 340M494 480 674 436M494 480 674 532"/>
+    <path d="M702 340 882 386M702 340 882 480M702 436 882 386M702 436 882 480M702 532 882 386M702 532 882 480"/>
+  </g>
+  <g fill="#351722" stroke="#f2d19a" stroke-width="4">
+    <circle cx="272" cy="340" r="15"/><circle cx="272" cy="436" r="15"/><circle cx="272" cy="532" r="15"/>
+    <circle cx="480" cy="292" r="15"/><circle cx="480" cy="386" r="15"/><circle cx="480" cy="480" r="15"/>
+    <circle cx="688" cy="340" r="15"/><circle cx="688" cy="436" r="15"/><circle cx="688" cy="532" r="15"/>
+    <circle cx="896" cy="386" r="15"/><circle cx="896" cy="480" r="15"/>
+  </g>
+  <g fill="#e0a36b" stroke="#fff1d8" stroke-width="3">
+    <circle cx="272" cy="436" r="9"/><circle cx="480" cy="386" r="9"/><circle cx="688" cy="436" r="9"/><circle cx="896" cy="480" r="9"/>
+  </g>
+  <g fill="#d0b998" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" text-anchor="middle">
+    <text x="272" y="590">INPUT</text><text x="480" y="544">LAYER 01</text><text x="688" y="590">LAYER 02</text><text x="896" y="538">OUTPUT</text>
+  </g>
+  <rect x="930" y="250" width="118" height="42" rx="21" fill="#3b1a23" stroke="#e0a36b" stroke-opacity=".5"/>
+  <text x="954" y="277" fill="#f2d19a" font-family="Arial,sans-serif" font-size="13" letter-spacing="1">BACKPROP</text>
+</svg>

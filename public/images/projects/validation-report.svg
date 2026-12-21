@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#32111e"/>
+      <stop offset="1" stop-color="#17080f"/>
+    </linearGradient>
+    <linearGradient id="line" x1="300" y1="580" x2="800" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c77a55"/>
+      <stop offset="1" stop-color="#f2d19a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" rx="36" fill="url(#bg)"/>
+  <rect x="76" y="62" width="1048" height="636" rx="28" stroke="#f2d19a" stroke-opacity=".16"/>
+  <text x="114" y="116" fill="#d0b998" font-family="Arial,sans-serif" font-size="17" letter-spacing="5">MODEL VALIDATION / 03</text>
+  <text x="114" y="178" fill="#f5e8d2" font-family="Arial,sans-serif" font-size="39" font-weight="700">Measure what matters.</text>
+  <rect x="114" y="220" width="438" height="408" rx="20" fill="#250d17" stroke="#f2d19a" stroke-opacity=".14"/>
+  <text x="148" y="266" fill="#f5e8d2" font-family="Arial,sans-serif" font-size="18" font-weight="700">Confusion matrix</text>
+  <g font-family="Arial,sans-serif" font-size="15" fill="#d0b998">
+    <text x="265" y="318">Predicted</text><text x="148" y="386">Actual</text>
+    <text x="266" y="348">Positive</text><text x="386" y="348">Negative</text>
+    <text x="182" y="418">Positive</text><text x="192" y="526">Negative</text>
+  </g>
+  <rect x="264" y="366" width="112" height="94" rx="12" fill="#c77a55" fill-opacity=".9"/>
+  <rect x="386" y="366" width="112" height="94" rx="12" fill="#51242a"/>
+  <rect x="264" y="470" width="112" height="94" rx="12" fill="#633038"/>
+  <rect x="386" y="470" width="112" height="94" rx="12" fill="#e0a36b" fill-opacity=".8"/>
+  <g fill="#fff1d8" font-family="Arial,sans-serif" font-size="28" font-weight="700" text-anchor="middle">
+    <text x="320" y="423">842</text><text x="442" y="423">36</text><text x="320" y="527">54</text><text x="442" y="527">711</text>
+  </g>
+  <rect x="580" y="220" width="506" height="408" rx="20" fill="#250d17" stroke="#f2d19a" stroke-opacity=".14"/>
+  <text x="616" y="266" fill="#f5e8d2" font-family="Arial,sans-serif" font-size="18" font-weight="700">Validation curve</text>
+  <g stroke="#f2d19a" stroke-opacity=".11">
+    <path d="M644 330H1036M644 390H1036M644 450H1036M644 510H1036M644 570H1036"/>
+    <path d="M704 310V590M784 310V590M864 310V590M944 310V590M1024 310V590"/>
+  </g>
+  <path d="M652 572C712 548 742 505 790 475S860 405 900 390 970 334 1038 320" stroke="url(#line)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M652 572 1038 320" stroke="#d0b998" stroke-opacity=".3" stroke-width="2" stroke-dasharray="8 10"/>
+  <g fill="#f2d19a" stroke="#32111e" stroke-width="4">
+    <circle cx="652" cy="572" r="8"/><circle cx="790" cy="475" r="8"/><circle cx="900" cy="390" r="8"/><circle cx="1038" cy="320" r="8"/>
+  </g>
+  <rect x="616" y="592" width="112" height="24" rx="12" fill="#3b1a23"/>
+  <text x="634" y="609" fill="#e0a36b" font-family="Arial,sans-serif" font-size="12" letter-spacing="1">ROC AUC 0.94</text>
+</svg>
