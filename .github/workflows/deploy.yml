@@ -30,14 +30,14 @@ jobs:
         run: npm install
 
       - name: Build
-        run: |
-          npm run build
-          ls -la
+        env:
+          GITHUB_PAGES: "true"
+        run: npm run build
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4
         with:
-          path: ./dist
+          path: ./out
 
   deploy:
     environment:
