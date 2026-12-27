@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 import path from "path";
 
-const repoName = "REPO-NAME"; // Apne GitHub repo ka exact naam likho
+const repoName = "REPOSITORY"; 
 const isPages = process.env.GITHUB_PAGES === "true";
 
 const nextConfig: NextConfig = {
