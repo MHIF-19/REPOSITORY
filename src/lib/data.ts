@@ -7,7 +7,7 @@ export const siteConfig = {
     "Building AI-driven solutions through data, algorithms, and continuous learning.",
   email: "hammadimran426@gmail.com",
   avatar: "/REPOSITORY/images/muhammad-hammad.png",
-  resume: "/REPOSITORY/Resume_Muhammad_Hammad.pdf",
+  resume: "/REPOSITORY/public/Resume_Muhammad_Hammad.pdf",
   socials: {
     github: "https://github.com/MHIF-19",
     linkedin: "https://www.linkedin.com/in/muhammad-hammad-imran-11a243350/",
