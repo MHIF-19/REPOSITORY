@@ -7,7 +7,7 @@ export const siteConfig = {
     "Building AI-driven solutions through data, algorithms, and continuous learning.",
   email: "hammadimran426@gmail.com",
   avatar: "/REPOSITORY/images/muhammad-hammad.png",
-  resume: "/Resume_Muhammad_Hammad.pdf",
+  resume: "/REPOSITORY/Resume_Muhammad_Hammad.pdf",
   socials: {
     github: "https://github.com/MHIF-19",
     linkedin: "https://www.linkedin.com/in/muhammad-hammad-imran-11a243350/",
@@ -112,7 +112,7 @@ export const projects: Project[] = [
       "Predictive modeling and data analysis across structured and unstructured datasets, with an emphasis on careful validation and model performance.",
     link: "",
     repo: "",
-    image: "/images/projects/machine-learning.svg",
+    image: "/REPOSITORY/images/projects/machine-learning.svg",
     accent: "#e0a36b",
   },
   {
@@ -124,7 +124,7 @@ export const projects: Project[] = [
       "Exploring neural networks and computer-vision techniques, from model experimentation and optimization to real-world application.",
     link: "",
     repo: "",
-    image: "/images/projects/computer-vision.svg",
+    image: "/REPOSITORY/images/projects/computer-vision.svg",
     accent: "#c77a55",
   },
 ];
