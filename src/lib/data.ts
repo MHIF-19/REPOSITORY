@@ -112,7 +112,7 @@ export const projects: Project[] = [
       "Predictive modeling and data analysis across structured and unstructured datasets, with an emphasis on careful validation and model performance.",
     link: "",
     repo: "",
-    image: "/REPOSITORY/public/images/projects/machine-learning.svg",
+    image: "/REPOSITORY/images/projects/machine-learning.svg",
     accent: "#e0a36b",
   },
   {
@@ -124,7 +124,7 @@ export const projects: Project[] = [
       "Exploring neural networks and computer-vision techniques, from model experimentation and optimization to real-world application.",
     link: "",
     repo: "",
-    image: "/REPOSITORY/public/images/projects/machine-learning.svg",
+    image: "/REPOSITORY/images/projects/machine-learning.svg",
     accent: "#c77a55",
   },
 ];
